@@ -3,8 +3,9 @@
 # BIENVENIDOS A LA APLICACIÓN DE DATOS DE KIMETSU NO YAIBA </p>
 ---
 ## Descripción
-En esta aplicación podréis encontrar todo tipo de datos relacionado con la serie **Kimtesu no Yaiba**, 
-con el fin de que el usuario se mantenga informado de su _serie favorita_
+<p>En esta aplicación podréis encontrar todo tipo de datos relacionado con la serie **Kimtesu no Yaiba**, 
+con el fin de que el usuario se mantenga informado de su _serie favorita_ </p>
+
 ![](https://ih1.redbubble.net/image.1875184595.9245/flat,128x,075,f-pad,128x128,f8f8f8.jpg)
 ***
 
