@@ -14,9 +14,10 @@ con el fin de que el usuario se mantenga informado de su _serie favorita_ </p>
    >  Nombre del personaje
    >>  Poderes y habilidades
 3. [Mangas](https://github.com/CristinaLunaRico/proyecto_clase/wiki/Home/_edit#mangas) 
-4. [Películas disponibles](https://github.com/CristinaLunaRico/proyecto_clase/wiki/Home/_edit#kimetsu-no-yaiba-mugen-ressha-hen) 
+4. [Películas disponibles](https://github.com/CristinaLunaRico/proyecto_clase/wiki/Home/_edit#kimetsu-no-yaiba-mugen-ressha-hen)
+5. [Bibliografía](https://github.com/CristinaLunaRico/proyecto_clase/wiki/Home/_edit#bibliograf%C3%ADa) 
 
-![](https://images.vexels.com/media/users/3/239753/isolated/lists/5ae91058f74a00b559ca88a2a39eaf24-rama-de-sakura-con-flores-planas.png)
+![Alt Text](https://c.tenor.com/fBGrvOq4xLIAAAAC/demon-slayer-kimetsu-no-yaiba.gif)
 ***
 ## **Sinopsis de la serie** 
 
@@ -68,6 +69,19 @@ Inosuke Hashibira (嘴はし平びら伊い之の助すけ, Hashibira Inosuke[?]
 - **Alta sensibilidad del tacto:** A raíz de vivir en las montañas prácticamente toda su vida, Inosuke había desarrollado un sentido del tacto bastante agudo. Gracias a este sentido tan desarrollado, era capaz de sentir hasta la menor vibración en el aire logrando así detectar tanto a enemigos como aliados.
 - **Flexibilidad:** Inosuke tenía un control completo de su propio cuerpo pudiendo incluso dislocarse las articulaciones de sus extremidades para ejecutar ataques más efectivos y a mayor distancia. Así como también lograr moverse entre espacios reducidos.
 
+`public class Lista {
+   
+    private Nodo inicio;
+   
+    private int tamanio;
+    
+    public void Lista(){
+        inicio = null;
+        tamanio = 0;
+    }`
+
+
+[comment]: <> (Hay muchos mas personajes, sólo he incluido los principales)
 ***
 
 ## Mangas 
@@ -81,6 +95,19 @@ Inosuke Hashibira (嘴はし平びら伊い之の助すけ, Hashibira Inosuke[?]
 | La Espada Robusta | 残酷, Zankoku | 9 capitulos | 2018 | [7,60€](https://www.casadellibro.com/libro-demon-slayer-t04/9782809476903/12558829)|
 | Hacía el Infierno |地獄へ, Jigoku he | 9 capitulos | 2018 | [9.76€](https://www.amazon.es/Demon-Slayer-Kimetsu-Yaiba-Vol/dp/1974700569)|
 
+##### codigo
+`   public Main() {
+
+        String[] columnNames = {"Nombre", "Años", "Apto",};
+        Object[][] datos = {
+            {"Juan", 25, false},
+            {"Sonia", 33, true},
+            {"Pedro", 42, false}};
+
+        DefaultTableModel dtm = new DefaultTableModel(datos, columnNames);
+        final JTable table = new JTable(dtm);
+`
+
 
 ***
 ## **Películas disponibles**
@@ -92,6 +119,7 @@ Kimetsu no Yaiba: Mugen Ressha-hen, también conocida como Demon Slayer: Mugen T
 La película es una secuela directa de la [serie de anime](https://es.wikipedia.org/wiki/Kimetsu_no_Yaiba) de 2019, está dirigida por Haruo Sotozaki y producida por [Ufotable](https://es.wikipedia.org/wiki/Ufotable).
 
 Se estrenó el 16 de octubre de 2020 en [Japón](https://es.wikipedia.org/wiki/Jap%C3%B3n), con un éxito generalizado, convirtiéndose en la película japonesa más taquillera de 2020, la primera película más taquillera de Japón,[6](https://es.wikipedia.org/wiki/Kimetsu_no_Yaiba:_Mugen_Ressha-hen#cite_note-6)​ [la película de anime más taquillera de la historia](https://es.wikipedia.org/wiki/Anexo:Pel%C3%ADculas_de_anime_con_las_mayores_recaudaciones), la película anime más taquillera de 2020 y la [película más taquillera del mundo en 2020](https://es.wikipedia.org/wiki/Anexo:Pel%C3%ADculas_con_mayores_recaudaciones_(2020)).
+
 
 
 ![](https://pics.filmaffinity.com/Kimetsu_no_Yaiba_Mugen_Ressha_hen_TV_Serie_de_TV-637333814-mmed.jpg)
@@ -107,4 +135,14 @@ public class Nodo {
         this.valor = 0;
         this.siguiente = null;
     }
-  `  
+  `
+***
+## **Bibliografía**  
+
+* [Enlace dónde he sacado la información de los personajes](https://kimetsu-no-yaiba.fandom.com/es/wiki/Kimetsu_no_Yaiba_Wiki)
+* [Enlace dónde he sacado la información de los mangas](https://kimetsu-no-yaiba.fandom.com/es/wiki/Anexo:_Vol%C3%BAmenes_del_manga#Espa%C3%B1a)
+* [Enlace de ayuda para crear el proyecto](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
+**Proyecto realizado por:** Cristina Luna Rico para la asignatura _Lenguaje de Marcas_ 1º Daw
+
+![](https://media4.giphy.com/media/QUKqSLmE7vmZP2PkZk/giphy.gif?cid=ecf05e47jufdlqdljpi29sgkvc2qwjec2xyu5lebisejh3qj&rid=giphy.gif&ct=g)
