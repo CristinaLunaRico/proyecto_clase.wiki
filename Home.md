@@ -3,8 +3,8 @@
 # BIENVENIDOS A LA APLICACIÓN DE DATOS DE KIMETSU NO YAIBA </p>
 ---
 ## Descripción
-<p>En esta aplicación podréis encontrar todo tipo de datos relacionado con la serie **Kimtesu no Yaiba**, 
-con el fin de que el usuario se mantenga informado de su _serie favorita_ </p>
+En esta aplicación podréis encontrar todo tipo de datos relacionado con la serie **Kimtesu no Yaiba**, 
+con el fin de que el usuario se mantenga informado de su _serie favorita_ 
 
 ![](https://ih1.redbubble.net/image.1875184595.9245/flat,128x,075,f-pad,128x128,f8f8f8.jpg)
 ***
@@ -17,7 +17,7 @@ con el fin de que el usuario se mantenga informado de su _serie favorita_ </p>
 4. [Películas disponibles](https://github.com/CristinaLunaRico/proyecto_clase/wiki/Home/_edit#kimetsu-no-yaiba-mugen-ressha-hen)
 5. [Bibliografía](https://github.com/CristinaLunaRico/proyecto_clase/wiki/Home/_edit#bibliograf%C3%ADa) 
 
-![Alt Text](https://c.tenor.com/fBGrvOq4xLIAAAAC/demon-slayer-kimetsu-no-yaiba.gif)
+![image](https://media3.giphy.com/media/ggR8oaGvhUbtndQSR4/giphy.gif?cid=ecf05e477erba8fst54gkyd6p4dxowzu4a9brcgaafvh5p6c&rid=giphy.gif&ct=g)
 ***
 ## **Sinopsis de la serie** 
 
